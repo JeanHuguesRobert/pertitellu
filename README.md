@@ -2,6 +2,12 @@
 Le "petit parti", initiative citoyenne, depuis Corte
 
 
+## Actualité — 23 décembre 2026
+
+Le [site public d’U Pertitellu](https://pertitellu.baronsmariani.org/) est de nouveau accessible à Corte. Hébergé sur Fracta2, il donne accès à 41 PDF historiques du conseil municipal et à quatre travaux documentaires complémentaires. Les fonctions de participation citoyenne restent à restaurer dans Inseme, dans le cadre de la [migration Survey → Inseme (#59)](https://github.com/JeanHuguesRobert/inseme/issues/59).
+
+Le texte ci-dessous conserve la présentation historique du projet municipal de 2026.
+
 **Campagne municipale Corte 2026 – Démocratie directe & tirage au sort**
 
 ---
